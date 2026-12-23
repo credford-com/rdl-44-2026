@@ -42,9 +42,12 @@ El decreto da los plazos en meses y en años desde la publicación o desde la en
 
 EFCAL: establecimiento financiero de crédito de actividad limitada. EFC: establecimiento financiero de crédito. Las concede el Banco de España, que tiene tres meses para resolver desde que la solicitud está completa.
 
+## Convalidación
+
+La Diputación Permanente del Congreso convalidó el decreto-ley el 22-12-2026, según la prensa. A 23-12-2026 el BOE no ha publicado el acuerdo.
+
 ## Lo que aún no se sabe
 
-- **La convalidación.** El Congreso tiene que votar el decreto-ley (Constitución, art. 86.2). La votación estaba convocada para el 22-12-2026 en la Diputación Permanente. Este archivo se actualiza cuando el resultado conste en el BOE.
 - **Los formularios.** El Banco de España no admite solicitudes hasta que el decreto esté en vigor y publique sus modelos. De esa fecha depende que el plazo del crédito al consumo acabe antes del 25-04-2027.
 - **El tope definitivo.** El 22 % TAE vale hasta que un reglamento fije el máximo de cada tipo de crédito.
 
@@ -52,4 +55,4 @@ EFCAL: establecimiento financiero de crédito de actividad limitada. EFC: establ
 
 Puedes copiar estas tablas citando la fuente: Credford, [credford.com](https://credford.com/). Informan, no sustituyen a un asesoramiento sobre tu caso. Si ves un error, abre una incidencia o escribe a hola@credford.com.
 
-Revisado el 22-12-2026.
+Revisado el 23-12-2026.
